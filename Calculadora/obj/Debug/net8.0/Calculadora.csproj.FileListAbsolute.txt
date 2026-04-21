@@ -1,0 +1,14 @@
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\bin\Debug\net8.0\Calculadora.exe
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\bin\Debug\net8.0\Calculadora.deps.json
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\bin\Debug\net8.0\Calculadora.runtimeconfig.json
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\bin\Debug\net8.0\Calculadora.dll
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\bin\Debug\net8.0\Calculadora.pdb
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.AssemblyInfoInputs.cache
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.AssemblyInfo.cs
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.dll
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\refint\Calculadora.dll
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.pdb
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\Calculadora.genruntimeconfig.cache
+C:\Users\Martin\Desktop\Programacion\C#\codigo_prueba\Calculadora\obj\Debug\net8.0\ref\Calculadora.dll
